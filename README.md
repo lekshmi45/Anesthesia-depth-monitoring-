@@ -111,4 +111,4 @@ data-driven alternative to proprietary BIS hardware in resource-limited settings
 
 ## 📄 License
 
-This project was developed as my study purpose of r programming 
+MIT License — feel free to use or build upon this work.
